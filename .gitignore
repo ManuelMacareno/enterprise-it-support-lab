@@ -1,0 +1,49 @@
+# Virtual machine disks
+*.qcow2
+*.vmdk
+*.vdi
+*.vhd
+*.vhdx
+*.raw
+
+# Installation media
+*.iso
+
+# Credentials and secrets
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+credentials*
+secrets*
+passwords*
+
+# Backup files
+*.bak
+*.backup
+WindowsImageBackup/
+backups/
+exports/
+
+# Unreviewed network captures
+*.pcap
+*.pcapng
+
+# Temporary files
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Original configurations and host identifiers
+/config/DC01.xml
+/config/corp-lab-network.xml
+/evidence/01-infrastructure/02-storage-validation.txt
+/evidence/01-infrastructure/03-network-validation.txt
